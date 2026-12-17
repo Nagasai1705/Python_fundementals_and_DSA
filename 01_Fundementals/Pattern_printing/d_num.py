@@ -6,11 +6,11 @@ for i in range(0,2*n-1):
         print(2*k-1,end=" ") 
     print()
 
-''' for v in range(n-(s-1)):
-        print(" ",end=" ")
+for v in range(n-(s-1)):
+    print(" ",end=" ")
     for o in range(1,s):
         print(o,end=" ")
-    print()'''
+    print()
     
 
     
