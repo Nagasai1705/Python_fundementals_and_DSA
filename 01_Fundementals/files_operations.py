@@ -30,7 +30,7 @@ print(Str)
 fp_to_read.close()"""
 
 #counting the spaces using one file and "r" mode only.
-fp_one=open("file_one.txt","r")
+'''fp_one=open("file_one.txt","r")
 line=''
 line=fp_one.readline()
 space=0
@@ -39,4 +39,10 @@ while line!="":
         if (line[i]==" "):
             space=space+1
     line=fp_one.readline()
-print("Number of spaces: ",space)            
+print("Number of spaces: ",space)  '''
+
+#reading binary files using "r" and "rb" modes.
+import os
+fp=open("PPP.png","rb",)
+print(fp.read())
+  
